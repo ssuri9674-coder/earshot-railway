@@ -11,7 +11,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     PATH="/opt/venv/bin:${PATH}"
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-      python3 python3-venv python3-pip ca-certificates \
+      python3 python3-venv python3-pip ca-certificates git \
     && rm -rf /var/lib/apt/lists/*
 
 RUN python3 -m venv /opt/venv \
